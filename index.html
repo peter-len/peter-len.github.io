@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Peter Len Freedom Radio</title>
+    <style>
+        body {
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            background-color: #000;
+            min-height: 100vh;
+        }
+        audio {
+            width: 100vh;
+        }
+    </style>
+</head>
+<body>
+    <script type="text/javascript">
+        var images = [
+            "img/03f18b53-dbd0-4a8c-80b6-b6af83ee179d.jpg",
+            "img/134d1285-a4ee-4146-b06b-7d9c36c3c563.jpg",
+            "img/15361c03-c1f4-45d5-b473-ca7c838b8cf6.jpg",
+            "img/18132ad6-8888-4d0e-8698-9d84ef4b0b57.jpg",
+            "img/1b70343f-1d31-4a1f-8344-b052fca1671a.jpg",
+            "img/25643f97-c001-4131-bf30-ae05b5955b12.jpg",
+            "img/25e03256-24ab-44c3-bb6b-b0c1b1dc577a.jpg",
+            "img/36d98eb9-e7b6-4d44-bc38-d673398d82f3.jpg",
+            "img/3d61e150-8ce5-4793-8cae-2842b7f73cb1.jpg",
+            "img/50244cb6-4259-4b8a-b30b-0b9620d3a032.jpg",
+            "img/5a7381f7-86d5-45e3-b723-7f622df83637.jpg",
+            "img/741eb333-0d68-414f-b336-75469e8eb5f9.jpg",
+            "img/858b1c63-5dab-487e-a555-732f3359d0fa.jpg",
+            "img/8ba8660d-9fee-4d02-91f3-e7d3faf5581a.jpg",
+            "img/8dad5866-d88d-433d-beb0-4bbb04259901.jpg",
+            "img/9229ffcb-3256-4fcc-8a74-051bba68e431.jpg",
+            "img/9c9e56d2-277c-46ba-a0cd-3054b0496c20.jpg",
+            "img/9d04ba26-e6ad-4cd5-b6ab-620dda81b399.jpg",
+            "img/a0c0ca88-0032-46c2-aef0-8cea5b6e4716.jpg",
+            "img/c31aff8c-eed8-44c6-b3df-6abc797000c6.jpg",
+            "img/c9f4c590-ac8c-4ed4-b673-599181655828.jpg",
+            "img/ce949c40-be22-4696-95c2-86a98269b99d.jpg",
+            "img/cf02029d-a9f1-404f-b78b-698763e5c3a2.jpg",
+            "img/d6a5e20d-468a-4db4-9821-9f88128c502c.jpg",
+            "img/ea1ae6de-e75c-44a5-b952-bf8bb1767a37.jpg"
+        ];
+
+        var index = Math.floor(Math.random() * images.length);
+
+        document.body.style.backgroundImage = "url('" + images[index] + "')";
+    </script>
+
+    <center>
+        <h1 style="color:white;">PLFR Stream</h1>
+        <audio controls>
+            <source src="http://92.244.18.102:8080/" type="audio/mpeg" />
+            <source src="http://92.244.18.102:8080/" type="audio/ogg" />
+            Your browser does not support the audio element.
+        </audio>
+    </center>
+</body>
+</html>
