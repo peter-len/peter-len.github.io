@@ -52,11 +52,10 @@
 
     <center>
         <h1 style="color:white;">PLFR Stream</h1>
-        <audio controls>
-            <source src="http://92.244.18.102:8080/" type="audio/mpeg" />
-            <source src="http://92.244.18.102:8080/" type="audio/ogg" />
-            Your browser does not support the audio element.
-        </audio>
+        <script>
+            var audio = new Audio('http://92.244.18.102:8080/?raw=true');
+            audio.play();
+        </script>
     </center>
 </body>
 </html>
